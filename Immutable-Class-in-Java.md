@@ -2,7 +2,7 @@ Immutable objects are instances whose state doesn’t change after it has been i
 
 Immutable class is good for caching purpose because you don’t need to worry about the value changes. Other benefit of immutable class is that it is inherently thread-safe, so you don’t need to worry about thread safety in case of multi-threaded environment.
 
-##How to make immutable class
+### How to make immutable class
 
 * Declare the class as final so it can’t be extended.
 * Make all fields private so that direct access is not allowed.
