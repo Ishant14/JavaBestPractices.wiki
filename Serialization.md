@@ -15,4 +15,8 @@ ava.io.NotSerializableException.
 
 4)The constructor of serializable class is not called during Serialization.
 
+### Refer below links for information and questions 💯 
+
+1)http://javarevisited.blogspot.in/2011/04/top-10-java-serialization-interview.html
+2)https://www.mkyong.com/java-best-practices/understand-the-serialversionuid/
 
