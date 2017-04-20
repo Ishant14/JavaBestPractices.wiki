@@ -22,3 +22,14 @@ Types of Application Server
 * Weblogic
 * WebLogic
 * WebSphere
+
+
+### Difference between Web Application and Enterprise Application ?
+
+* Web application - JSP, Servlet, Java 
+2.web apps are programs which created to run in a web browser. 
+
+* Enterprise App is deployed in Application server which has Web container, EJB container, set up for messaging services etc. 
+EE app. - JSP, Servlet, Java, EJB, Web Services, JMS 
+
+2.enterprise app is an integrated program which usually used in a large companies
