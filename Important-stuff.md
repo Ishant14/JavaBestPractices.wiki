@@ -9,3 +9,7 @@ To undo git add . use git reset (no dot).
 
 Searched words: 
 undo git add unstage remove git rm --cached filename.txt git delete from index cancel from commit
+
+*************************************************************************************************
+https://www.tektutorialshub.com/location-strategies-angular/
+************************************************************************************************
