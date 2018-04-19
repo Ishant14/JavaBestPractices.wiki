@@ -16,3 +16,5 @@ https://www.tektutorialshub.com/location-strategies-angular/
 Difference between HTTPClint and HTTP module
 https://blog.hackages.io/angular-http-httpclient-same-but-different-86a50bbcc450
 ************************************************************************************************
+https://blog.hackages.io/rxjs-5-5-piping-all-the-things-9d469d1b3f44
+***********************************************************************************************
