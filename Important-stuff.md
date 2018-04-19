@@ -13,3 +13,6 @@ undo git add unstage remove git rm --cached filename.txt git delete from index c
 *************************************************************************************************
 https://www.tektutorialshub.com/location-strategies-angular/
 ************************************************************************************************
+Difference between HTTPClint and HTTP module
+https://blog.hackages.io/angular-http-httpclient-same-but-different-86a50bbcc450
+************************************************************************************************
