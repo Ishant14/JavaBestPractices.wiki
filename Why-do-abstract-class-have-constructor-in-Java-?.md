@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/260666/can-an-abstract-class-have-a-constructor
